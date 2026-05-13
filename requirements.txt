@@ -1,0 +1,5 @@
+pandas
+oop
+business-logic
+statistics
+reporting
